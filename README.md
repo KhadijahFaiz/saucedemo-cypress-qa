@@ -1,4 +1,4 @@
-fgtgt# Sauce Demo QA Automation - Cypress
+# Sauce Demo QA Automation - Cypress
 
 Automated test suite for the Vertecza QA Intern technical assignment. This project validates the core functionality of the Sauce Demo e-commerce site.
 
